@@ -1,6 +1,6 @@
 # Primary Website Visual System and Redesign Policy
 
-**Last updated:** October 31, 2026  
+**Last updated:** December 24, 2026  
 **Status:** Premium Academic Precision visual system approved; Vercel DNS cutover is complete; public restoration verification remains in progress. The focused Premium Services visibility correction is restoration defect remediation, not completion of the broader homepage redesign.  
 **Authority:** Primary reference for the visual redesign of the Apriori Consultants website
 
@@ -244,3 +244,13 @@ These are design principles, not templates. Preserve Apriori's own navy/red iden
 - **Correction:** set each testimonial-card Reveal wrapper to full slide width; set the slide's inner wrapper and card container to full width; prevent flex shrinking of Slick's measured slides; retain equal-width card centering; and make the mobile arrow insets symmetric so the card centre and arrow midpoint share the same axis.
 - **Preserved:** testimonial copy, images, order, autoplay, transition speed, dots, navigation behavior, section spacing, other homepage sections, global Slick styles, authenticated-only pages, and mock-test screens.
 - **Verification:** Vercel production build and READY state are required before public verification. Browser-level visual confirmation at desktop, tablet, and mobile remains a separate check; do not claim visual acceptance from a successful build alone.
+
+
+## 10. December 24, 2026 — Homepage testimonial slider vertical spacing balance
+
+- **Scope:** homepage Testimonials slider and the immediate transition to the following Flagship Programs section. The separate `/Testimonials` page and its stylesheet remain untouched.
+- **Issue:** the visible heading-to-card gap was 34 px on desktop (30 px tablet, 24 px mobile), while the bottom of the slider pagination had additional Slick slider margin, Testimonials section bottom padding, and the next section's top padding.
+- **Correction:** preserve the existing heading-to-card gaps; remove the extra Slick dotted-slider bottom margin and Testimonials section bottom padding; set the following homepage section's top padding to 59 px desktop, 55 px tablet, and 49 px mobile. With Slick pagination positioned 25 px below the slider flow, the remaining visible gap after the dots is 34 px, 30 px, and 24 px respectively—the same as above the cards at each breakpoint.
+- **Preserved:** testimonial copy, images, order, card dimensions, autoplay, transition speed, dots, arrows, global Slick styles, section order, all other homepage content, authenticated-only pages, and mock-test screens.
+- **Files:** `src/styles/home/testimonials.module.css`, `src/styles/home/news.module.css`, and this policy record.
+- **Verification:** production build and Vercel READY status are required. Browser-level measurement at desktop, tablet, and mobile must be recorded separately; do not claim visual acceptance from a successful build alone.

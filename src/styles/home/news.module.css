@@ -8,7 +8,7 @@
   width: 100%;
   max-width: var(--home-content-max, 1280px);
   margin: 0 auto;
-  padding: var(--home-section-space, 72px) var(--home-gutter, 6vw) 30px;
+  padding: 59px var(--home-gutter, 6vw) 30px;
   text-align: center;
   font-family: "Open Sans", sans-serif;
 }
@@ -105,7 +105,7 @@
 }
 
 @media screen and (max-width: 1024px) {
-  .topcontainer { padding-top: var(--home-section-space, 64px); }
+  .topcontainer { padding-top: 55px; }
 
   .cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -118,7 +118,7 @@
 
 @media screen and (max-width: 720px) {
   .topcontainer {
-    padding: var(--home-section-space, 48px) var(--home-gutter, 5vw) 24px;
+    padding: 49px var(--home-gutter, 5vw) 24px;
   }
 
   .headingtext { width: 100%; }

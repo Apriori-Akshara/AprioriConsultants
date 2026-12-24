@@ -9,7 +9,7 @@
   width: 100%;
   min-height: 0;
   margin: 0;
-  padding: var(--home-section-space, 72px) var(--home-gutter, 6vw);
+  padding: var(--home-section-space, 72px) var(--home-gutter, 6vw) 0;
   overflow: hidden;
   font-family: "Open Sans", sans-serif;
   background: #0d162f;
@@ -54,6 +54,11 @@
   width: 100%;
   max-width: 1120px;
   margin: 0 auto;
+}
+
+/* Keep the space after pagination equal to the heading-to-card gap. */
+.slider :global(.slick-dotted.slick-slider) {
+  margin-bottom: 0;
 }
 
 .slider :global(.slick-track) {
@@ -136,7 +141,7 @@
 
 @media screen and (max-width: 1024px) {
   .slidercontainer {
-    padding: var(--home-section-space, 64px) var(--home-gutter, 5vw);
+    padding: var(--home-section-space, 64px) var(--home-gutter, 5vw) 0;
   }
 
   .heading { margin-bottom: 30px; }
@@ -150,7 +155,7 @@
 @media screen and (max-width: 720px) {
   .slidercontainer {
     min-height: 0;
-    padding: var(--home-section-space, 48px) var(--home-gutter, 5vw);
+    padding: var(--home-section-space, 48px) var(--home-gutter, 5vw) 0;
   }
 
   .heading { margin-bottom: 24px; }
