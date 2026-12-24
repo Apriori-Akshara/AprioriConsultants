@@ -9,7 +9,7 @@
   width: 100%;
   min-height: 0;
   margin: 0;
-  padding: var(--home-section-space, 72px) var(--home-gutter, 6vw);
+  padding: var(--home-section-space, 72px) var(--home-gutter, 6vw) calc(var(--home-section-space, 72px) / 2);
   overflow: hidden;
   font-family: "Open Sans", sans-serif;
   background: #0d162f;
@@ -56,6 +56,15 @@
   margin: 0 auto;
 }
 
+/* Keep the navigation row and the space beneath this carousel in proportion. */
+.slider:global(.slick-dotted.slick-slider) {
+  margin-bottom: 15px;
+}
+
+.slider :global(.slick-dots) {
+  bottom: -12.5px;
+}
+
 .slider :global(.slick-track) {
   display: flex;
   align-items: stretch;
@@ -72,7 +81,7 @@
   justify-content: center;
   box-sizing: border-box;
   height: 100%;
-  padding: 0 10px 12px;
+  padding: 0 10px 6px;
 }
 
 .card {
@@ -130,7 +139,7 @@
 
 @media screen and (max-width: 1024px) {
   .slidercontainer {
-    padding: var(--home-section-space, 64px) var(--home-gutter, 5vw);
+    padding: var(--home-section-space, 64px) var(--home-gutter, 5vw) calc(var(--home-section-space, 64px) / 2);
   }
 
   .heading { margin-bottom: 30px; }
@@ -144,13 +153,13 @@
 @media screen and (max-width: 720px) {
   .slidercontainer {
     min-height: 0;
-    padding: var(--home-section-space, 48px) var(--home-gutter, 5vw);
+    padding: var(--home-section-space, 48px) var(--home-gutter, 5vw) calc(var(--home-section-space, 48px) / 2);
   }
 
   .heading { margin-bottom: 24px; }
   .slider { width: 100%; }
 
-  .cardcontainer { padding: 0 0 10px; }
+  .cardcontainer { padding: 0 0 5px; }
 
   .card {
     width: 100%;

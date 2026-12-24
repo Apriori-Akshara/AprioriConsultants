@@ -237,3 +237,11 @@ These are design principles, not templates. Preserve Apriori's own navy/red iden
 - No browser viewport/computed-layout or browser-console inspection was performed. Live visual acceptance at 1440×900, 768×1024 and 390×844 remains pending.
 - No copy, content, links, routes, page order, functionality, form markup, global styles, other public pages, authenticated-only pages, mock-test screens, APIs, backend settings, Render resources or DNS records were changed.
 
+## 9. December 24, 2026 — Testimonials section bottom-spacing refinement
+
+- **Scope:** homepage Testimonials section only. Reduce the visible clearance from the bottom of the testimonial card/navigation area to the next section by 50%, while leaving the section's top spacing and the News section's own styles unchanged.
+- **Implementation:** halve the testimonial card-container bottom padding, locally scoped Slick dotted-slider bottom margin and dot offset, and the Testimonials section's bottom padding. Apply the reduction at desktop, tablet, and mobile breakpoints. All Slick overrides remain scoped to the Testimonials slider.
+- **Files:** `src/styles/home/testimonials.module.css` and this documentation record.
+- **Isolation:** no copy, section order, card content, navigation behavior, global stylesheet, other carousel, authenticated-only page, or mock-test screen is changed.
+- **Verification:** source-level spacing values are checked as a 50% reduction at the existing responsive breakpoints. Production deployment and live viewport inspection must be recorded separately; no visual acceptance is claimed without those checks.
+
