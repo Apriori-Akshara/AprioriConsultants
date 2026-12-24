@@ -62,15 +62,21 @@
 }
 
 .slider :global(.slick-slide) {
+  flex: 0 0 auto;
   height: auto;
 }
 
-.slider :global(.slick-slide > div) { height: 100%; }
+.slider :global(.slick-slide > div) {
+  width: 100%;
+  height: 100%;
+}
 
 .cardcontainer {
   display: flex;
   justify-content: center;
   box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
   height: 100%;
   padding: 0 10px 12px;
 }
@@ -150,7 +156,11 @@
   .heading { margin-bottom: 24px; }
   .slider { width: 100%; }
 
-  .cardcontainer { padding: 0 0 10px; }
+  /* Keep the card centred on the same axis as the paired navigation arrows. */
+  .slider :global(.slick-prev) { left: 10px; }
+  .slider :global(.slick-next) { right: 10px; }
+
+  .cardcontainer { padding: 0; }
 
   .card {
     width: 100%;

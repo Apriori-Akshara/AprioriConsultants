@@ -54,7 +54,7 @@ function Testimonials() {
       <Slider className={styles.slider} {...settings}>
 
         <div className={styles.cardcontainer}>
-        <Reveal>
+        <Reveal width="100%">
         <div className={styles.card}>
           <div className={styles.imgcontainer}>
             <Image className={styles.img} src={"/testimonials/testimonial-img2.png"} width={400} height={400} alt="image"/>
@@ -70,7 +70,7 @@ function Testimonials() {
         </div>
 
         <div className={styles.cardcontainer}>
-        <Reveal>
+        <Reveal width="100%">
         <div className={styles.card}>
           <div className={styles.imgcontainer}>
             <Image className={styles.img} src={"/testimonials/testimonial-img1.png"} width={400} height={400} alt="image"/>
@@ -86,7 +86,7 @@ function Testimonials() {
         </div>
 
         <div className={styles.cardcontainer}>
-        <Reveal>
+        <Reveal width="100%">
         <div className={styles.card}>
           <div className={styles.imgcontainer}>
             <Image className={styles.img} src={"/testimonials/testimonial-img5.png"} width={400} height={400} alt="image"/>
@@ -102,7 +102,7 @@ function Testimonials() {
         </div>
 
         <div className={styles.cardcontainer}>
-        <Reveal>
+        <Reveal width="100%">
         <div className={styles.card}>
           <div className={styles.imgcontainer}>
             <Image className={styles.img} src={"/testimonials/testimonial-img3.png"} width={400} height={400} alt="image"/>
@@ -118,7 +118,7 @@ function Testimonials() {
         </div>
 
         <div className={styles.cardcontainer}>
-        <Reveal>
+        <Reveal width="100%">
         <div className={styles.card}>
           <div className={styles.imgcontainer}>
             <Image className={styles.img} src={"/testimonials/testimonial-img4.png"} width={400} height={400} alt="image"/>
@@ -134,7 +134,7 @@ function Testimonials() {
         </div>
 
         <div className={styles.cardcontainer}>
-        <Reveal>
+        <Reveal width="100%">
         <div className={styles.card}>
           <div className={styles.imgcontainer}>
             <Image className={styles.img} src={"/testimonials/testimonial-img19.png"} width={400} height={400} alt="image"/>

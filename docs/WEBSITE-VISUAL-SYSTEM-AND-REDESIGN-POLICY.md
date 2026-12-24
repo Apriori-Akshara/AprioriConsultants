@@ -237,3 +237,10 @@ These are design principles, not templates. Preserve Apriori's own navy/red iden
 - No browser viewport/computed-layout or browser-console inspection was performed. Live visual acceptance at 1440×900, 768×1024 and 390×844 remains pending.
 - No copy, content, links, routes, page order, functionality, form markup, global styles, other public pages, authenticated-only pages, mock-test screens, APIs, backend settings, Render resources or DNS records were changed.
 
+## 9. December 24, 2026 — Homepage testimonial slider centering correction
+
+- **Scope:** the testimonial carousel on the homepage only: `components/Home/testimonials.js` and `src/styles/home/testimonials.module.css`. The separate `/Testimonials` page and its styles are not modified.
+- **Cause addressed:** the per-slide `Reveal` wrapper defaults to `fit-content`, so the flex-centred card can be centred inside a content-sized wrapper instead of the full slide. The track also uses flex layout while Slick computes slide widths; fixed non-shrinking slide sizing is required to keep the track's measured slide geometry stable.
+- **Correction:** set each testimonial-card Reveal wrapper to full slide width; set the slide's inner wrapper and card container to full width; prevent flex shrinking of Slick's measured slides; retain equal-width card centering; and make the mobile arrow insets symmetric so the card centre and arrow midpoint share the same axis.
+- **Preserved:** testimonial copy, images, order, autoplay, transition speed, dots, navigation behavior, section spacing, other homepage sections, global Slick styles, authenticated-only pages, and mock-test screens.
+- **Verification:** Vercel production build and READY state are required before public verification. Browser-level visual confirmation at desktop, tablet, and mobile remains a separate check; do not claim visual acceptance from a successful build alone.
